@@ -8,7 +8,7 @@ public class DTSDemoTarget : TargetRules
 	public DTSDemoTarget(TargetInfo Target) : base(Target)
 	{
 		Type = TargetType.Game;
-		DefaultBuildSettings = BuildSettingsVersion.V7;
+		DefaultBuildSettings = BuildSettingsVersion.V8;
 
 		ExtraModuleNames.AddRange( new string[] { "DTSDemo" } );
 	}
